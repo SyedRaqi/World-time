@@ -35,4 +35,4 @@ git clone https://github.com/SyedRaqi/World-time.git
 cd World-time
 ```
 
-<img src="assets/worldtime-pro-footer.svg" alt="World Time. Every city, every hour. Built by Syed Raqi." width="100%"/>
+<img src="worldtime-pro-footer.svg" alt="World Time. Every city, every hour. Built by Syed Raqi." width="100%"/>
